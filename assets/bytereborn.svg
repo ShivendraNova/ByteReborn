@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="180" viewBox="0 0 720 180" role="img" aria-labelledby="title desc">
+  <title id="title">ByteReborn</title>
+  <desc id="desc">A purple and cyan phoenix made of Python bytecode brackets.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop stop-color="#aa79ff"/>
+      <stop offset="1" stop-color="#42e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="180" rx="24" fill="#0b0b12"/>
+  <path d="M92 37 51 86l41 49M126 37l41 49-41 49M108 28l-18 126" fill="none" stroke="url(#g)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="202" y="95" fill="#f7f3ff" font-family="Inter,Arial,sans-serif" font-size="52" font-weight="700">Byte<tspan fill="url(#g)">Reborn</tspan></text>
+  <text x="204" y="130" fill="#aaa2b7" font-family="Inter,Arial,sans-serif" font-size="18">Bring your lost Python source code back to life.</text>
+</svg>
